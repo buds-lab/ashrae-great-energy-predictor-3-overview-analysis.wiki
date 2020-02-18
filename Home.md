@@ -18,3 +18,5 @@
 
 #### Section 4 - Winners
    * People/Demographics/Models
+
+#### [Curation of Machine Learning Tutorials](wiki/Curation-of-Machine-Learning-Tutorials)
